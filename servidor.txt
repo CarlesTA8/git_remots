@@ -1,4 +1,11 @@
+ HEAD
 Nombre: servidor01
 Sistema operativo: Ubuntu Server
 Memoria RAM: 16 GB
 Direccion IP: 192.168.1.100
+
+Nombre: servidor01
+Sistema operativo: Ubuntu Server
+Memoria RAM: 16 GB
+Dirección IP: 192.168.1.100
+4b5eebf59ece12aaca8d6f5bd8fff8503b2513e5

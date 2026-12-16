@@ -1,4 +1,9 @@
 SSH
+ HEAD
 APache
 DNS
 
+
+Apache
+TELNET
+4b5eebf59ece12aaca8d6f5bd8fff8503b2513e5
